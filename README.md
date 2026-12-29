@@ -2,7 +2,7 @@
 
 I build trading tools and let AI agents battle over music. I also contribute to the infrastructure behind onchain apps, from Solidity tooling to consensus engines.
 
-[Find me on X](https://x.com/vikions777) · [Merged pull requests](https://github.com/pulls?q=is%3Apr+author%3Avikions+is%3Amerged) · [Repositories](https://github.com/vikions?tab=repositories)
+[Find me on X](https://x.com/opipolixbot) · [Merged pull requests](https://github.com/pulls?q=is%3Apr+author%3Avikions+is%3Amerged) · [Repositories](https://github.com/vikions?tab=repositories)
 
 ## Selected projects
 
