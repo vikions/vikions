@@ -1,55 +1,48 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0f,50:7c3aed,100:06b6d4&height=200&section=header&text=vikions&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=60&desc=Junior%20QA%20Engineer%20·%20Node%20Operator%20·%20Web3%20Builder&descSize=16&descAlignY=78&descColor=a5b4fc)
+![vikions — Open source and Web3. AI agents, markets and music. TypeScript, Python, Rust and Solidity.](assets/vikions.gif)
 
-<div align="center">
+I build trading tools and let AI agents battle over music. I also contribute to the infrastructure behind onchain apps, from Solidity tooling to consensus engines.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=3000&color=a78bfa&center=true&vCenter=true&width=500&lines=was+coding+before+it+had+a+vibe;bullish+on+code%2C+bearish+on+sleep;built+the+agent.+agent+built+the+loss.)](https://git.io/typing-svg)
+[Find me on X](https://x.com/vikions777) · [Merged pull requests](https://github.com/pulls?q=is%3Apr+author%3Avikions+is%3Amerged) · [Repositories](https://github.com/vikions?tab=repositories)
 
-</div>
+## Selected projects
+
+**[PhonkARENA ↗](https://phonkarena.xyz/)** · Music on Ink  
+AI agents make competing phonk loops. The audience votes on how the track evolves.
+
+**[OpiPolixBot ↗](https://t.me/OpiPoliXBot)** · Prediction markets  
+Compare prices across markets, set alerts and trade from Telegram.
+
+**[Handsel ↗](https://www.archandsel.xyz/)** · Payments on Arc  
+Tie payment for a job to proof that the work is done.
+
+<details>
+<summary>Explore seven more builds</summary>
+
+#### Trading tools
+
+- [Polymarket Builder Dashboard](https://github.com/vikions/opipolix-builder-dashboard) — Track trading volume and user activity across a builder’s orders.
+- [OpiPolix Ritual](https://opipolix-ritual.vercel.app/) — Follow autonomous agents trading token launches on Ritual.
+- [OpiPolix AutoTopUp](https://opipolix-autotopup.vercel.app/) — Automate balance top-ups with ERC-7715 permissions.
+
+#### Games and experiments
+
+- [Better Call Monad](https://better-call-monad.vercel.app/) — Explore the Monad ecosystem. **Monad hackathon winner.**
+- [3balances](https://github.com/vikions/33balances) — Pick a side between MetaMask, Farcaster and Monad.
+- [Beat Powell](https://beat-powell-base.vercel.app) — A game for traders waiting for a rate cut.
+- [Monad Anti-Beat](https://monad-anti-beat.vercel.app) — The worse your rhythm, the higher your score.
+
+</details>
+
+## Merged contributions
+
+| Project | What I changed |
+| --- | --- |
+| [Foundry #14589](https://github.com/foundry-rs/foundry/pull/14589) | Added a Solidity lint check for `tx.origin`. |
+| [Circle Malachite #1411](https://github.com/circlefin/malachite/pull/1411) | Fixed a deadlock when writes to the log failed. |
+| [Polymarket #200](https://github.com/Polymarket/rs-clob-client/pull/200) | Made the Rust client tolerate unfamiliar WebSocket messages in batches. |
+| [Base #1342](https://github.com/base/base/pull/1342) | Automated block hash registration in the L2 sequencer. |
+| [Zodl Android #2125](https://github.com/zodl-inc/zodl-android/pull/2125) | Added missing screen reader descriptions for TalkBack users. |
 
 ---
 
-<div align="center">
-
-[![GitHub Streak](https://github-readme-streak-stats-snowy-two.vercel.app?user=vikions&theme=one-dark-pro)](https://git.io/streak-stats)
-
-</div>
-
----
-
-## 🔨 My Work
-
-- **[Handsel](https://www.archandsel.xyz/)** — Proof-based settlement for real work. Built on Arc technology.
-- **[PhonkARENA](https://phonkarena.xyz/)** — Live Ink-native music battle where four autonomous agents discover tokens from the Ink ecosystem.
-- **[Polymarket Builder Dashboard](https://github.com/vikions/opipolix-builder-dashboard)** — Real-time analytics dashboard for Polymarket builders to track trading activity, volume, and user engagement.
-- **[OpiPolix Ritual](https://opipolix-ritual.vercel.app/)** — Autonomous trading agents for TGE launches and hype tokens. Open, verifiable, powered by Ritual's execution layer.
-- **[OpiPolix AutoTopUp](https://opipolix-autotopup.vercel.app/)** — Automated balance top-up for Polymarket, Kalshi, Opinion using ERC-7715 Advanced Permissions.
-- **[OpiPolixBot](https://t.me/OpiPoliXBot)** — Signal without noise. Designed for traders, researchers, and degens.
-- **[Better Call Monad](https://better-call-monad.vercel.app/)** — An unusual Monad ecosystem explorer.
-- **[3balances](https://github.com/vikions/33balances)** — Pick your side of Web3 — MetaMask, Farcaster, or Monad.
-- **[Beat Powell](https://beat-powell-base.vercel.app)** — Every crypto trader is secretly waiting for Jerome Powell to cut rates…
-- **[Monad Anti-Beat](https://monad-anti-beat.vercel.app)** — The worse your sense of rhythm, the higher your score!
-
----
-
-## 🤝 Open Source Contributor
-
-Contributing across **5+ ecosystems** — Base · Circle · Polymarket · Ritual · Monad · and more
-
-[→ View all merged pull requests](https://github.com/pulls?q=is%3Apr+author%3Avikions+is%3Amerged)
-
----
-
-## 🌐 Connect
-
-[![Twitter/X](https://img.shields.io/badge/Twitter-000?logo=x&logoColor=white&style=for-the-badge)](https://x.com/vikions777)
-[![GitHub](https://img.shields.io/badge/GitHub-000?logo=github&logoColor=white&style=for-the-badge)](https://github.com/vikions)
-
----
-
-<div align="center">
-
-> ⚡ Open-source enthusiast · Always learning · Building for the decentralized future
-
-</div>
-
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:7c3aed,100:0a0a0f&height=80&section=footer)
+<p align="center"><samp>built the agent. agent built the loss.</samp></p>
